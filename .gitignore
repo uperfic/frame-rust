@@ -34,5 +34,6 @@ desktop.ini
 
 # Local-only engineering notes (kept locally, not published to GitHub)
 /AGENTS.md
+/MEMORY.md
 /DECISIONS.md
 /target_*/
